@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="6.0-dev">
+   <meiHead>
+      <fileDesc>
+         <titleStmt>
+            <title>Bounding boxes of a pedal line over two systems</title>
+            <respStmt>
+               <persName role="encoder">Ed Wei</persName>
+            </respStmt>
+         </titleStmt>
+         <pubStmt>
+            <date isodate="2026-12-27">2026-12-27</date>
+         </pubStmt>
+         <seriesStmt>
+            <title>Verovio test suite</title>
+         </seriesStmt>
+         <notesStmt>
+            <annot>With svgBoundingBoxes, each segment of a pedal line is expected to have a bounding box around it, in its own system. The boxes are made visible in red with svgCss.</annot>
+         </notesStmt>
+      </fileDesc>
+      <encodingDesc>
+         <appInfo>
+            <application version="6.5.0" label="2">
+               <name>Verovio</name>
+            </application>
+         </appInfo>
+      </encodingDesc>
+      <extMeta><![CDATA[ { "breaks": "encoded", "pageWidth": 1200, "svgBoundingBoxes": true, "svgCss": "g.pedal.bounding-box rect { stroke: red; stroke-width: 10px; }" }]]></extMeta>
+   </meiHead>
+   <music>
+      <body>
+         <mdiv>
+            <score>
+               <scoreDef>
+                  <staffGrp>
+                     <staffDef n="1" lines="5" clef.shape="F" clef.line="4" meter.count="4" meter.unit="4" />
+                  </staffGrp>
+               </scoreDef>
+               <section>
+                  <pb />
+                  <sb />
+                  <measure n="1">
+                     <staff n="1">
+                        <layer n="1">
+                           <note dur="1" oct="3" pname="d" />
+                        </layer>
+                     </staff>
+                     <pedal staff="1" tstamp="1" dir="down" form="line" />
+                  </measure>
+                  <sb />
+                  <measure n="2" right="end">
+                     <staff n="1">
+                        <layer n="1">
+                           <note dur="1" oct="3" pname="d" />
+                        </layer>
+                     </staff>
+                     <pedal staff="1" tstamp="5" dir="up" form="line" />
+                  </measure>
+               </section>
+            </score>
+         </mdiv>
+      </body>
+   </music>
+</mei>
