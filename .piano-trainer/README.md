@@ -20,6 +20,9 @@ Build the command-line program first, from a copy of our Verovio (about 5 to 10 
     cmake -S path/to/verovio-source/cmake -B build -DCMAKE_BUILD_TYPE=Release
     cmake --build build --parallel 4
 
-Recorded on Linux with a release build. On a Mac, small rounding differences are possible and not
-tested yet: there, record the version before the change first, then compare, and don't commit it. `font-002` can't be drawn by the command-line program and
+The record depends on the platform. It was made on Linux (x86) with a release build. On a Mac, about
+130 drawings differ from it with every version, probably from rounding. So on a Mac, record the
+version before the change first, then compare, and don't commit that record.
+
+`font-002` can't be drawn by the command-line program and
 is recorded as failed.
