@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="6.0-dev">
+   <meiHead>
+      <fileDesc>
+         <titleStmt>
+            <title>Grace notes within a beamSpan</title>
+         </titleStmt>
+         <pubStmt />
+      </fileDesc>
+   </meiHead>
+   <music>
+      <body>
+         <mdiv>
+            <score>
+               <scoreDef>
+                  <staffGrp>
+                     <staffDef n="1" lines="5" clef.shape="G" clef.line="2" meter.count="2" meter.unit="4" />
+                  </staffGrp>
+               </scoreDef>
+               <section>
+                  <measure n="1">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="first" dur="8" oct="4" pname="d" />
+                           <note dur="8" oct="4" pname="f" />
+                           <note dur="8" oct="4" pname="d" grace="unacc" stem.mod="1slash" />
+                           <note dur="8" oct="4" pname="g" />
+                           <beam>
+                              <note dur="16" oct="4" pname="g" grace="acc" />
+                              <note dur="16" oct="4" pname="a" grace="acc" />
+                           </beam>
+                           <note xml:id="last" dur="8" oct="4" pname="b" />
+                        </layer>
+                     </staff>
+                     <beamSpan startid="#first" endid="#last" />
+                  </measure>
+               </section>
+            </score>
+         </mdiv>
+      </body>
+   </music>
+</mei>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="6.0-dev">
+   <meiHead>
+      <fileDesc>
+         <titleStmt>
+            <title>Ties with the lower layer first</title>
+         </titleStmt>
+         <pubStmt>
+            <date isodate="2026-12-28">2026-12-28</date>
+         </pubStmt>
+         <notesStmt>
+            <annot>The ties should be on the outer sides, away from the notes of the other layer.</annot>
+         </notesStmt>
+      </fileDesc>
+   </meiHead>
+   <music>
+      <body>
+         <mdiv>
+            <score>
+               <scoreDef meter.count="4" meter.unit="4">
+                  <staffGrp>
+                     <staffDef n="1" lines="5" clef.shape="G" clef.line="2" />
+                  </staffGrp>
+               </scoreDef>
+               <section>
+                  <measure n="1">
+                     <staff n="1">
+                        <layer n="1">
+                           <note dur="2" oct="4" pname="e" stem.dir="down" tie="i" />
+                           <note dur="2" oct="4" pname="e" stem.dir="down" tie="t" />
+                        </layer>
+                        <layer n="2">
+                           <note dur="2" oct="5" pname="c" stem.dir="up" tie="i" />
+                           <note dur="2" oct="5" pname="c" stem.dir="up" tie="t" />
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="2" right="end">
+                     <staff n="1">
+                        <layer n="1">
+                           <note dur="2" oct="4" pname="f" stem.dir="down" tie="i" />
+                           <note dur="2" oct="4" pname="f" stem.dir="down" tie="t" />
+                        </layer>
+                        <layer n="2">
+                           <note dur="4" oct="5" pname="d" stem.dir="up" />
+                           <note dur="4" oct="5" pname="e" stem.dir="up" />
+                           <note dur="4" oct="5" pname="d" stem.dir="up" />
+                           <note dur="4" oct="5" pname="e" stem.dir="up" />
+                        </layer>
+                     </staff>
+                  </measure>
+               </section>
+            </score>
+         </mdiv>
+      </body>
+   </music>
+</mei>
