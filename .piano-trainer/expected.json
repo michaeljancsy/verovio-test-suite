@@ -60,6 +60,8 @@
  "_piano-trainer/beam-left-open-in-another-part.musicxml": "5371e2a44c1051d8",
  "_piano-trainer/beam-of-hidden-notes.musicxml": "c3671cb69164633a",
  "_piano-trainer/beam-over-a-line-break.musicxml": "6a374268a076e961",
+ "_piano-trainer/beam-starting-before-another-has-ended.musicxml": "e62221940e8aa498",
+ "_piano-trainer/beam-starting-with-a-triplet.musicxml": "cd411aee9f66c5d8",
  "_piano-trainer/beams-in-two-voices-crash.musicxml": "fb06440b3c08e248",
  "_piano-trainer/bracket-on-a-beam-between-staves.musicxml": "33d11695a8649b6f",
  "_piano-trainer/clef-after-a-voice-that-ends-early.musicxml": "6f5e800bee354645",
