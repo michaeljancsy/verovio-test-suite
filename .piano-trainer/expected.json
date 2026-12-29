@@ -58,6 +58,7 @@
  "_piano-trainer/beam-changes-voice.musicxml": "3b6a221ee9483564",
  "_piano-trainer/beam-end-in-its-own-voice.musicxml": "ff8b3258a6d5151f",
  "_piano-trainer/beam-left-open-in-another-part.musicxml": "5371e2a44c1051d8",
+ "_piano-trainer/beam-starting-before-another-has-ended.musicxml": "e62221940e8aa498",
  "_piano-trainer/beam-starting-with-a-triplet.musicxml": "cd411aee9f66c5d8",
  "_piano-trainer/beams-in-two-voices-crash.musicxml": "fb06440b3c08e248",
  "_piano-trainer/bracket-on-a-beam-between-staves.musicxml": "33d11695a8649b6f",
