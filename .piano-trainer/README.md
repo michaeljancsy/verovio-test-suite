@@ -15,5 +15,11 @@ differ. Look at their drawings, add a new score for the change, and record the n
     python3 .piano-trainer/check.py path/to/verovio path/to/verovio-source/data
     python3 .piano-trainer/check.py path/to/verovio path/to/verovio-source/data --record
 
-Recorded on Linux with a release build. `font-002` can't be drawn by the command-line program and
+Build the command-line program first, from a copy of our Verovio (about 5 to 10 minutes):
+
+    cmake -S path/to/verovio-source/cmake -B build -DCMAKE_BUILD_TYPE=Release
+    cmake --build build --parallel 4
+
+Recorded on Linux with a release build. On a Mac, small rounding differences are possible and not
+tested yet: there, record the version before the change first, then compare, and don't commit it. `font-002` can't be drawn by the command-line program and
 is recorded as failed.
