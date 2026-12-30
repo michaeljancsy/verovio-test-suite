@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1"><meiHead><fileDesc><titleStmt><title>A slur that ends after the last measure</title></titleStmt><pubStmt/></fileDesc><extMeta><![CDATA[ { "openControlEvents": true } ]]></extMeta></meiHead><music><body><mdiv><score><scoreDef meter.count="4" meter.unit="4"><staffGrp><staffDef n="1" lines="5" clef.shape="G" clef.line="2"/></staffGrp></scoreDef>
+<section><measure n="1"><staff n="1"><layer n="1"><note xml:id="n1" dur="1" pname="g" oct="4"/></layer></staff><slur startid="#n1" tstamp2="5m+1"/></measure></section>
+</score></mdiv></body></music></mei>
