@@ -1,0 +1,579 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="6.0-dev">
+   <meiHead>
+      <fileDesc>
+         <titleStmt>
+            <title>Ties from a time to a chord, some of them in the next system</title>
+         </titleStmt>
+         <pubStmt />
+      </fileDesc>
+   </meiHead>
+   <music>
+      <body>
+         <mdiv>
+            <score>
+               <scoreDef>
+                  <staffGrp>
+                     <staffDef n="1" lines="5" clef.shape="G" clef.line="2" meter.count="4" meter.unit="4" />
+                  </staffGrp>
+               </scoreDef>
+               <section>
+                  <measure n="1">
+                     <staff n="1">
+                        <layer n="1">
+                           <chord dur="4">
+                              <note xml:id="first1" oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <tie staff="1" tstamp="4.5" endid="#first2" />
+                  </measure>
+                  <measure n="2">
+                     <staff n="1">
+                        <layer n="1">
+                           <chord dur="4">
+                              <note xml:id="first2" oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <tie staff="1" tstamp="4.5" endid="#first3" />
+                  </measure>
+                  <measure n="3">
+                     <staff n="1">
+                        <layer n="1">
+                           <chord dur="4">
+                              <note xml:id="first3" oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <tie staff="1" tstamp="4.5" endid="#first4" />
+                  </measure>
+                  <measure n="4">
+                     <staff n="1">
+                        <layer n="1">
+                           <chord dur="4">
+                              <note xml:id="first4" oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <tie staff="1" tstamp="4.5" endid="#first5" />
+                  </measure>
+                  <measure n="5">
+                     <staff n="1">
+                        <layer n="1">
+                           <chord dur="4">
+                              <note xml:id="first5" oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <tie staff="1" tstamp="4.5" endid="#first6" />
+                  </measure>
+                  <measure n="6">
+                     <staff n="1">
+                        <layer n="1">
+                           <chord dur="4">
+                              <note xml:id="first6" oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <tie staff="1" tstamp="4.5" endid="#first7" />
+                  </measure>
+                  <measure n="7">
+                     <staff n="1">
+                        <layer n="1">
+                           <chord dur="4">
+                              <note xml:id="first7" oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <tie staff="1" tstamp="4.5" endid="#first8" />
+                  </measure>
+                  <measure n="8">
+                     <staff n="1">
+                        <layer n="1">
+                           <chord dur="4">
+                              <note xml:id="first8" oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <tie staff="1" tstamp="4.5" endid="#first9" />
+                  </measure>
+                  <measure n="9">
+                     <staff n="1">
+                        <layer n="1">
+                           <chord dur="4">
+                              <note xml:id="first9" oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <tie staff="1" tstamp="4.5" endid="#first10" />
+                  </measure>
+                  <measure n="10">
+                     <staff n="1">
+                        <layer n="1">
+                           <chord dur="4">
+                              <note xml:id="first10" oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <tie staff="1" tstamp="4.5" endid="#first11" />
+                  </measure>
+                  <measure n="11">
+                     <staff n="1">
+                        <layer n="1">
+                           <chord dur="4">
+                              <note xml:id="first11" oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <tie staff="1" tstamp="4.5" endid="#first12" />
+                  </measure>
+                  <measure n="12">
+                     <staff n="1">
+                        <layer n="1">
+                           <chord dur="4">
+                              <note xml:id="first12" oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <tie staff="1" tstamp="4.5" endid="#first13" />
+                  </measure>
+                  <measure n="13">
+                     <staff n="1">
+                        <layer n="1">
+                           <chord dur="4">
+                              <note xml:id="first13" oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <tie staff="1" tstamp="4.5" endid="#first14" />
+                  </measure>
+                  <measure n="14">
+                     <staff n="1">
+                        <layer n="1">
+                           <chord dur="4">
+                              <note xml:id="first14" oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <tie staff="1" tstamp="4.5" endid="#first15" />
+                  </measure>
+                  <measure n="15">
+                     <staff n="1">
+                        <layer n="1">
+                           <chord dur="4">
+                              <note xml:id="first15" oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <tie staff="1" tstamp="4.5" endid="#first16" />
+                  </measure>
+                  <measure n="16">
+                     <staff n="1">
+                        <layer n="1">
+                           <chord dur="4">
+                              <note xml:id="first16" oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <tie staff="1" tstamp="4.5" endid="#first17" />
+                  </measure>
+                  <measure n="17">
+                     <staff n="1">
+                        <layer n="1">
+                           <chord dur="4">
+                              <note xml:id="first17" oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <tie staff="1" tstamp="4.5" endid="#first18" />
+                  </measure>
+                  <measure n="18">
+                     <staff n="1">
+                        <layer n="1">
+                           <chord dur="4">
+                              <note xml:id="first18" oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <tie staff="1" tstamp="4.5" endid="#first19" />
+                  </measure>
+                  <measure n="19">
+                     <staff n="1">
+                        <layer n="1">
+                           <chord dur="4">
+                              <note xml:id="first19" oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <tie staff="1" tstamp="4.5" endid="#first20" />
+                  </measure>
+                  <measure n="20">
+                     <staff n="1">
+                        <layer n="1">
+                           <chord dur="4">
+                              <note xml:id="first20" oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <tie staff="1" tstamp="4.5" endid="#first21" />
+                  </measure>
+                  <measure n="21">
+                     <staff n="1">
+                        <layer n="1">
+                           <chord dur="4">
+                              <note xml:id="first21" oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <tie staff="1" tstamp="4.5" endid="#first22" />
+                  </measure>
+                  <measure n="22">
+                     <staff n="1">
+                        <layer n="1">
+                           <chord dur="4">
+                              <note xml:id="first22" oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <tie staff="1" tstamp="4.5" endid="#first23" />
+                  </measure>
+                  <measure n="23">
+                     <staff n="1">
+                        <layer n="1">
+                           <chord dur="4">
+                              <note xml:id="first23" oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <tie staff="1" tstamp="4.5" endid="#first24" />
+                  </measure>
+                  <measure n="24">
+                     <staff n="1">
+                        <layer n="1">
+                           <chord dur="4">
+                              <note xml:id="first24" oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                           <chord dur="4">
+                              <note oct="5" pname="c" />
+                              <note oct="5" pname="e" />
+                           </chord>
+                        </layer>
+                     </staff>
+                  </measure>
+               </section>
+            </score>
+         </mdiv>
+      </body>
+   </music>
+</mei>
