@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="6.0-dev">
+   <meiHead>
+      <fileDesc>
+         <titleStmt>
+            <title>Ties of chords with adjacent notes on another staff</title>
+         </titleStmt>
+         <pubStmt />
+      </fileDesc>
+   </meiHead>
+   <music>
+      <body>
+         <mdiv>
+            <score>
+               <scoreDef>
+                  <staffGrp>
+                     <staffDef n="1" lines="5" clef.shape="G" clef.line="2" meter.count="4" meter.unit="4" />
+                     <staffDef n="2" lines="5" clef.shape="G" clef.line="2" meter.count="4" meter.unit="4" />
+                  </staffGrp>
+               </scoreDef>
+               <section>
+                  <measure n="1">
+                     <staff n="1">
+                        <layer n="1">
+                           <chord dur="16" stem.dir="down" staff="2">
+                              <note xml:id="c1" oct="5" pname="c" />
+                              <note xml:id="d1" oct="5" pname="d" />
+                              <note xml:id="e1" oct="5" pname="e" />
+                           </chord>
+                           <chord dur="16" stem.dir="down" staff="2">
+                              <note xml:id="c2" oct="5" pname="c" />
+                              <note xml:id="d2" oct="5" pname="d" />
+                              <note xml:id="e2" oct="5" pname="e" />
+                           </chord>
+                           <rest dur="8" />
+                           <rest dur="4" />
+                           <rest dur="2" />
+                        </layer>
+                     </staff>
+                     <staff n="2">
+                        <layer n="1">
+                           <mRest />
+                        </layer>
+                     </staff>
+                     <tie startid="#c1" endid="#c2" />
+                     <tie startid="#d1" endid="#d2" />
+                     <tie startid="#e1" endid="#e2" />
+                  </measure>
+               </section>
+            </score>
+         </mdiv>
+      </body>
+   </music>
+</mei>
