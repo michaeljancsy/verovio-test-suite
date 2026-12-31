@@ -11,7 +11,7 @@
             <date isodate="2026-12-31">2026-12-31</date>
          </pubStmt>
          <notesStmt>
-            <annot>The second beam of the first group is a short stub at the last note and doesn’t start at the silence. In the second group both beams go from note to note. In the third group the second and the third beam start at the first of the two last notes, without a stub before it. In the fourth group the silence is as long as an eighth note, so each note has its own stub.</annot>
+            <annot>The second beam of the first group is a short stub at the last note and doesn’t start at the silence. In the second group both beams go from note to note. In the third group the second and the third beam start at the first of the two last notes, without a stub before it. In the fourth group the silence is as long as an eighth note, so each note has its own stub. In the fifth group the third beam points to the left, in the sixth to the right.</annot>
          </notesStmt>
       </fileDesc>
    </meiHead>
@@ -50,6 +50,18 @@
                               <note dur="16" oct="4" pname="g" />
                               <space dur="8" />
                               <note dur="16" oct="4" pname="a" />
+                           </beam>
+                           <beam>
+                              <note dur="16" oct="4" pname="g" />
+                              <space dur="16" />
+                              <note dur="32" oct="4" pname="a" />
+                              <note dur="8" oct="4" pname="g" />
+                           </beam>
+                           <beam>
+                              <note dur="8" oct="4" pname="g" />
+                              <space dur="16" />
+                              <note dur="32" oct="4" pname="a" />
+                              <note dur="16" oct="4" pname="g" />
                            </beam>
                         </layer>
                      </staff>
