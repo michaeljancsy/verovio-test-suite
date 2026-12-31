@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="6.0-dev">
+   <meiHead>
+      <fileDesc>
+         <titleStmt>
+            <title>Notes with and without a dot on one head</title>
+         </titleStmt>
+         <pubStmt>
+            <date isodate="2026-12-31">2026-12-31</date>
+         </pubStmt>
+         <notesStmt>
+            <annot>In the first measure each pair shares one head, also when one of them is in a chord. In the second measure the stems have the same direction or one note is white, so there are two heads.</annot>
+         </notesStmt>
+      </fileDesc>
+   </meiHead>
+   <music>
+      <body>
+         <mdiv>
+            <score>
+               <scoreDef meter.count="4" meter.unit="4">
+                  <staffGrp>
+                     <staffDef n="1" lines="5" clef.shape="G" clef.line="2" />
+                  </staffGrp>
+               </scoreDef>
+               <section>
+                  <measure n="1">
+                     <staff n="1">
+                        <layer n="1">
+                           <note dur="8" oct="4" pname="g" stem.dir="up" />
+                           <note dur="4" oct="4" pname="a" stem.dir="up" />
+                           <note dur="8" oct="4" pname="g" stem.dir="up" />
+                           <note dur="4" oct="4" pname="b" stem.dir="up" />
+                        </layer>
+                        <layer n="2">
+                           <note dur="4" oct="4" pname="g" stem.dir="down" dots="1" />
+                           <chord dur="4" stem.dir="down" dots="1">
+                              <note oct="4" pname="g" />
+                              <note oct="4" pname="e" />
+                           </chord>
+                           <note dur="4" oct="4" pname="d" stem.dir="down" />
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="2" right="end">
+                     <staff n="1">
+                        <layer n="1">
+                           <note dur="4" oct="4" pname="g" stem.dir="up" dots="1" />
+                           <note dur="8" oct="4" pname="a" stem.dir="up" />
+                           <note dur="2" oct="4" pname="g" stem.dir="up" />
+                        </layer>
+                        <layer n="2">
+                           <note dur="4" oct="4" pname="g" stem.dir="up" />
+                           <note dur="4" oct="4" pname="d" stem.dir="down" />
+                           <note dur="4" oct="4" pname="g" stem.dir="down" dots="1" />
+                           <note dur="8" oct="4" pname="d" stem.dir="down" />
+                        </layer>
+                     </staff>
+                  </measure>
+               </section>
+            </score>
+         </mdiv>
+      </body>
+   </music>
+</mei>
