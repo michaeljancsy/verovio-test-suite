@@ -47,10 +47,18 @@
                            </beam>
                            <note xml:id="n1" dur="8" oct="4" pname="g" visible="false" />
                            <note xml:id="n2" dur="8" oct="4" pname="g" visible="false" />
-                           <space dur="4" />
+                           <chord xml:id="c1" dur="8">
+                              <note oct="4" pname="e" visible="false" />
+                              <note oct="4" pname="g" visible="false" />
+                           </chord>
+                           <chord xml:id="c2" dur="8">
+                              <note oct="4" pname="f" visible="false" />
+                              <note oct="4" pname="a" visible="false" />
+                           </chord>
                         </layer>
                      </staff>
                      <beamSpan startid="#n1" endid="#n2" plist="#n1 #n2" />
+                     <beamSpan startid="#c1" endid="#c2" plist="#c1 #c2" />
                   </measure>
                   <measure n="2" right="end">
                      <staff n="1">
