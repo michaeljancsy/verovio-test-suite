@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- A clef change at a start repeat sign stands after the sign (measures 2 and 3). At a normal barline and at an end repeat sign alone, it stands before it (measures 4 and 5), and also if a rest or a measure repeat fills the measure (measures 6 and 8), or if a new key follows (measure 7). -->
+<!-- A clef change at a start repeat sign stands after the sign (measures 2 and 3), also if the divisions change there (measure 3). At a normal barline and at an end repeat sign alone, it stands before it (measures 4 and 5), and also if a rest or a measure repeat fills the measure (measures 6 and 8), or if a new key follows (measure 7). -->
 <score-partwise version="4.0">
   <part-list><score-part id="P1"><part-name></part-name></score-part></part-list>
   <part id="P1">
@@ -10,10 +10,10 @@
       <barline location="left"><bar-style>heavy-light</bar-style><repeat direction="forward"/></barline><attributes><clef number="2"><sign>G</sign><line>2</line></clef></attributes><note><pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>whole</type><staff>1</staff></note><backup><duration>4</duration></backup><note><pitch><step>C</step><octave>4</octave></pitch><duration>4</duration><voice>2</voice><type>whole</type><staff>2</staff></note><barline location="right"><bar-style>light-heavy</bar-style><repeat direction="backward"/></barline>
     </measure>
     <measure number="3">
-      <barline location="left"><bar-style>heavy-light</bar-style><repeat direction="forward"/></barline><attributes><clef number="2"><sign>F</sign><line>4</line></clef></attributes><note><pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>whole</type><staff>1</staff></note><backup><duration>4</duration></backup><note><pitch><step>C</step><octave>3</octave></pitch><duration>4</duration><voice>2</voice><type>whole</type><staff>2</staff></note>
+      <barline location="left"><bar-style>heavy-light</bar-style><repeat direction="forward"/></barline><attributes><divisions>2</divisions><clef number="2"><sign>F</sign><line>4</line></clef></attributes><note><pitch><step>G</step><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>whole</type><staff>1</staff></note><backup><duration>8</duration></backup><note><pitch><step>C</step><octave>3</octave></pitch><duration>8</duration><voice>2</voice><type>whole</type><staff>2</staff></note>
     </measure>
     <measure number="4">
-      <attributes><clef number="2"><sign>G</sign><line>2</line></clef></attributes><note><pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>whole</type><staff>1</staff></note><backup><duration>4</duration></backup><note><pitch><step>C</step><octave>4</octave></pitch><duration>4</duration><voice>2</voice><type>whole</type><staff>2</staff></note><barline location="right"><bar-style>light-heavy</bar-style><repeat direction="backward"/></barline>
+      <attributes><divisions>1</divisions><clef number="2"><sign>G</sign><line>2</line></clef></attributes><note><pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>whole</type><staff>1</staff></note><backup><duration>4</duration></backup><note><pitch><step>C</step><octave>4</octave></pitch><duration>4</duration><voice>2</voice><type>whole</type><staff>2</staff></note><barline location="right"><bar-style>light-heavy</bar-style><repeat direction="backward"/></barline>
     </measure>
     <measure number="5">
       <attributes><clef number="2"><sign>F</sign><line>4</line></clef></attributes><note><pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>whole</type><staff>1</staff></note><backup><duration>4</duration></backup><note><pitch><step>C</step><octave>3</octave></pitch><duration>4</duration><voice>2</voice><type>whole</type><staff>2</staff></note>
