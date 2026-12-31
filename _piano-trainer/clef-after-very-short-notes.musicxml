@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<score-partwise version="4.0"><part-list><score-part id="P1"><part-name/></score-part></part-list>
+  <!-- The clef comes after the shortest notes. Only the last note is in the bass clef -->
+  <part id="P1">
+    <measure number="1"><attributes><divisions>256</divisions><time><beats>1</beats><beat-type>4</beat-type></time><staves>1</staves><clef number="1"><sign>G</sign><line>2</line></clef></attributes>
+      <note><pitch><step>C</step><octave>5</octave></pitch><duration>128</duration><voice>1</voice><type>eighth</type><staff>1</staff></note>
+      <note><pitch><step>D</step><octave>5</octave></pitch><duration>64</duration><voice>1</voice><type>16th</type><staff>1</staff></note>
+      <note><pitch><step>E</step><octave>5</octave></pitch><duration>32</duration><voice>1</voice><type>32nd</type><staff>1</staff></note>
+      <note><pitch><step>F</step><octave>5</octave></pitch><duration>16</duration><voice>1</voice><type>64th</type><staff>1</staff></note>
+      <note><pitch><step>G</step><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>128th</type><staff>1</staff></note>
+      <note><pitch><step>A</step><octave>5</octave></pitch><duration>4</duration><voice>1</voice><type>256th</type><staff>1</staff></note>
+      <note><pitch><step>A</step><octave>5</octave></pitch><duration>2</duration><voice>1</voice><type>512th</type><staff>1</staff></note>
+      <note><pitch><step>B</step><octave>5</octave></pitch><duration>2</duration><voice>1</voice><type>512th</type><staff>1</staff></note><attributes><clef number="1"><sign>F</sign><line>4</line></clef></attributes>
+      <note><pitch><step>C</step><octave>3</octave></pitch><duration>256</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+    </measure></part></score-partwise>
