@@ -11,7 +11,7 @@
             <date isodate="2026-12-31">2026-12-31</date>
          </pubStmt>
          <notesStmt>
-            <annot>Nothing shows below the notes of the first measure. In the second measure the beam stays, because only its first note is hidden.</annot>
+            <annot>Nothing shows below the notes of the first measure. In the second measure the beams stay, because only their first note or chord is hidden. The hidden chord keeps its stem, which some scores let reach a visible chord on the other staff.</annot>
          </notesStmt>
       </fileDesc>
    </meiHead>
@@ -47,18 +47,10 @@
                            </beam>
                            <note xml:id="n1" dur="8" oct="4" pname="g" visible="false" />
                            <note xml:id="n2" dur="8" oct="4" pname="g" visible="false" />
-                           <chord xml:id="c1" dur="8">
-                              <note oct="4" pname="e" visible="false" />
-                              <note oct="4" pname="g" visible="false" />
-                           </chord>
-                           <chord xml:id="c2" dur="8">
-                              <note oct="4" pname="f" visible="false" />
-                              <note oct="4" pname="a" visible="false" />
-                           </chord>
+                           <space dur="4" />
                         </layer>
                      </staff>
                      <beamSpan startid="#n1" endid="#n2" plist="#n1 #n2" />
-                     <beamSpan startid="#c1" endid="#c2" plist="#c1 #c2" />
                   </measure>
                   <measure n="2" right="end">
                      <staff n="1">
@@ -69,7 +61,14 @@
                               <note dur="8" oct="4" pname="b" />
                            </beam>
                            <note dur="8" oct="5" pname="c" />
-                           <note dur="2" oct="5" pname="c" visible="false" />
+                           <beam>
+                              <chord dur="8">
+                                 <note oct="4" pname="e" visible="false" />
+                                 <note oct="4" pname="g" visible="false" />
+                              </chord>
+                              <note dur="8" oct="5" pname="c" />
+                           </beam>
+                           <space dur="4" />
                         </layer>
                      </staff>
                   </measure>
