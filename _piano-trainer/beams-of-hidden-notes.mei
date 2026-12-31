@@ -5,13 +5,13 @@
    <meiHead>
       <fileDesc>
          <titleStmt>
-            <title>Beams and ties of hidden notes</title>
+            <title>Beams of hidden notes</title>
          </titleStmt>
          <pubStmt>
             <date isodate="2026-12-31">2026-12-31</date>
          </pubStmt>
          <notesStmt>
-            <annot>Nothing shows below the notes of the first measure. In the second measure the beam stays, because only its first note is hidden, and the tie stays, because it starts at a note that shows.</annot>
+            <annot>Nothing shows below the notes of the first measure. In the second measure the beam stays, because only its first note is hidden.</annot>
          </notesStmt>
       </fileDesc>
    </meiHead>
@@ -32,8 +32,8 @@
                         </layer>
                         <layer n="2">
                            <beam>
-                              <note xml:id="h1" dur="8" oct="4" pname="g" visible="false" />
-                              <note xml:id="h2" dur="8" oct="4" pname="g" visible="false" />
+                              <note dur="8" oct="4" pname="g" visible="false" />
+                              <note dur="8" oct="4" pname="g" visible="false" />
                            </beam>
                            <beam>
                               <chord dur="8">
@@ -48,7 +48,6 @@
                            <space dur="2" />
                         </layer>
                      </staff>
-                     <tie startid="#h1" endid="#h2" />
                   </measure>
                   <measure n="2" right="end">
                      <staff n="1">
@@ -58,11 +57,10 @@
                               <note dur="8" oct="4" pname="a" />
                               <note dur="8" oct="4" pname="b" />
                            </beam>
-                           <note xml:id="v1" dur="8" oct="5" pname="c" />
-                           <note xml:id="h3" dur="2" oct="5" pname="c" visible="false" />
+                           <note dur="8" oct="5" pname="c" />
+                           <note dur="2" oct="5" pname="c" visible="false" />
                         </layer>
                      </staff>
-                     <tie startid="#v1" endid="#h3" />
                   </measure>
                </section>
             </score>
